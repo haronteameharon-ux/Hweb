@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.back-btn {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.45);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+
+    backdrop-filter: blur(8px);
+
+    transition: 0.3s ease;
+
+    z-index: 1000;
+}
+
+.back-btn:hover {
+    background: #00e5ff;
+    color: #111;
+
+    transform: translateX(-4px);
+
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.3);
+}
+
+@media (max-width: 600px) {
+    .back-btn {
+        top: 15px;
+        left: 15px;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* Main page */
+.page {
+    min-height: 100vh;
+
+    /* Use the SAME background URL from your index.css */
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.68)
+        ),
+        url("ocean\ ui.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+/* Main content */
+.content {
+    width: 100%;
+    max-width: 950px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    background: rgba(0, 0, 0, 0.52);
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    border-radius: 22px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.content h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.content h1::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    background: #00e5ff;
+
+    margin: 15px auto 30px;
+
+    border-radius: 10px;
+}
+
+/* Main paragraphs */
+.content > p {
+    max-width: 750px;
+
+    margin: 0 auto 20px;
+
+    color: #dddddd;
+
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Skill boxes */
+.skill-box {
+    margin-top: 25px;
+
+    padding: 28px;
+
+    background-image: url(ocean\ ui.jpg);
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+
+    border-radius: 17px;
+
+    text-align: left;
+
+    transition: 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-6px);
+
+    background: rgba(0, 229, 255, 0.08);
+
+    border-color: #00e5ff;
+
+    box-shadow: 0 10px 30px rgba(0, 229, 255, 0.12);
+   
+}
+
+.skill-box h2 {
+    color: #1c2ed1;
+
+    font-size: 27px;
+
+    margin-bottom: 12px;
+}
+
+.skill-box p {
+    color: #0a0a0a;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .page {
+        padding: 25px 15px;
+    }
+
+    .content {
+        padding: 35px 20px;
+    }
+
+    .content h1 {
+        font-size: 42px;
+    }
+
+    .content > p {
+        font-size: 16px;
+    }
+
+    .skill-box {
+        padding: 22px;
+    }
+
+    .skill-box h2 {
+        font-size: 23px;
+    }
+
+    .skill-box p {
+        font-size: 16px;
+    }
+}

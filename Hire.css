@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.back-btn {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.45);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+
+    backdrop-filter: blur(8px);
+
+    transition: 0.3s ease;
+
+    z-index: 1000;
+}
+
+.back-btn:hover {
+    background: #00e5ff;
+    color: #111;
+
+    transform: translateX(-4px);
+
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.3);
+}
+
+@media (max-width: 600px) {
+    .back-btn {
+        top: 15px;
+        left: 15px;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.page {
+    min-height: 100vh;
+
+    /* Put the SAME background URL from your index.css here */
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.70)),
+        url("ocean\ ui.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+.content {
+    width: 100%;
+    max-width: 850px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    background: rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 22px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.content h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.content h1::after {
+    content: "";
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    background: #6ec8e6;
+
+    margin: 15px auto 30px;
+
+    border-radius: 10px;
+}
+
+.content > p {
+    color: #fdfafa;
+    font-size: 18px;
+    line-height: 1.8;
+
+    max-width: 700px;
+    margin: 0 auto 20px;
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.contact-box {
+    margin-top: 40px;
+    padding: 30px;
+
+    background-image: url(ocean\ ui.jpg);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 18px;
+}
+
+
+.contact-box h2 {
+    color: #0e0e0e;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    color: #040404;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.contact-box strong {
+    color: #311bdb;
+}
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 25px 15px;
+    }
+
+    .content {
+        padding: 35px 20px;
+    }
+
+    .content h1 {
+        font-size: 42px;
+    }
+
+    .content > p {
+        font-size: 16px;
+    }
+
+    .contact-box {
+        padding: 25px 15px;
+    }
+}
